@@ -9,8 +9,10 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@huggingface/transformers": "^3.5.2",
     "@lottiefiles/dotlottie-react": "^0.13.2",
     "@material-tailwind/react": "^3.0.0-beta.24",
+    "axios": "^1.10.0",
     "eventsource-parser": "^3.0.0",
     "next": "15.2.2",
     "openai": "^4.87.3",
